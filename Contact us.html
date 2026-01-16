@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APP-Web-Final-Project</title>
+    <link rel="stylesheet" href="Contact us-styles.css">
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Lobster&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fleur+De+Leah&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Lobster&family=Pacifico&display=swap">
+    <link rel="stylesheet" href="contact us-styles.css">
+    <style>
+        h1 {
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        input {
+            width: 100%;
+            height: 30px;
+            border-radius: 10px;
+            border: none;
+        }
+
+        div {
+            margin-bottom: 10px;
+            margin-top: 10px;
+        }
+
+        label {
+            display: block;
+        }
+
+        main {
+            background-color: orange;
+            padding: 20px;
+            width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        textarea {
+            width: 100%;
+            height: 100px;
+            border-radius: 10px;
+            border: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 8px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        h1 {
+            font-family: "Lobster", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html"><span class="icon">🍳🥞🥐🍴📱</span>Home</a></li>
+            <li><a href="Drinks.html">Drinks</a></li>
+            <li><a href="Main Dishes.html">Main dishes</a></li>
+            <li><a href="Sides.html">Sides</a></li>
+            <li><a href="Contact us.html">Contact us</a></li>
+        </ul>
+    </nav>
+    <header>
+        <h1>Get in touch</h1>
+    </header>
+    <main>
+        <form action="confirmation.html" method="GET" class="form">
+            <div>
+                <label for="first-name" class="inline-label">First Name: </label>
+                <input type="text" name="first-name" id="first-name" required />
+            </div>
+
+            <div>
+                <label for="last-name" class="inline-label">Last Name: </label>
+                <input type="text" name="last-name" id="last-name" required />
+            </div>
+
+            <div>
+                <label for="email" class="inline-label">Email: </label>
+                <input type="text" name="email" id="email" required />
+            </div>
+
+            <div>
+                <label for="phone-number" class="inline-label">Phone Number: </label>
+                <input type="number" name="phone-number" id="phone-number" required />
+            </div>
+
+            <div>
+                <label for="what's on your mind?">What's on your mind?</label>
+                <textarea id="what's on your mind?"></textarea>
+            </div>
+
+            <div>
+                <button type="Submit">Submit</button>
+            </div>
+    </main>
+    <footer>
+        <p><strong>Created by Narges Hussaini</strong></p>
+    </footer>
+</body>
+
+</html>
